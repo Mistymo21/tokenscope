@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TokenScope
 
-## Getting Started
+A cryptocurrency analytics platform currently under development.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+TokenScope is designed to provide users with deeper insights into cryptocurrencies by combining market data, token information, and analytics into one platform.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## The Problem
 
-## Learn More
+Many cryptocurrency tracking platforms focus primarily on prices and basic statistics, making it difficult for users to gather comprehensive token information from a single source.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Solution
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+TokenScope aims to deliver detailed token analytics, security insights, and market information through an intuitive interface.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Current Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Live Market Data
+- Token Information
+- Interactive Charts
+- Responsive Interface
+
+---
+
+## Planned Features
+
+- Security Analysis
+- Holder Analytics
+- Smart Contract Insights
+- Wallet Tracking
+- AI-Powered Risk Assessment
+
+---
+
+## Technologies Used
+
+- Next.js
+- CSS
+
+---
+
+## Status
+
+🚧 Currently in Development
+
+---
+
+## Future Improvements
+
+- Mobile Version
+- Portfolio Tracking
+- Watchlist
+- Multi-Chain Support
+
+---
+
+## Author
+
+Yusuf Muhammed
